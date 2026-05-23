@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>R17 ESCAPE</title>
+<link rel="icon" href="assets/logo.png" />
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ===== HEADER NAV ===== -->
+<header class="topbar">
+  <a href="#inicio" class="brand" id="brandLogo">
+    <img src="assets/logo.png" alt="R17" class="brand-logo-img" />
+  </a>
+  <nav class="topnav">
+    <a href="#inicio"     class="nav-btn"><span>INICIO</span></a>
+    <a href="#lore"       class="nav-btn"><span>LORE</span></a>
+    <a href="#personaje"  class="nav-btn"><span>R17</span></a>
+    <a href="#gameplay"   class="nav-btn"><span>GAMEPLAY</span></a>
+    <a href="#niveles"    class="nav-btn"><span>NIVELES</span></a>
+    <a href="#timeline"   class="nav-btn"><span>LÍNEA DE TIEMPO</span></a>
+    <a href="#equipo"     class="nav-btn"><span>EQUIPO</span></a>
+  </nav>
+</header>
+
+<!-- Lightbox para ver logo de cerca -->
+<div id="logoLightbox" class="lightbox" aria-hidden="true">
+  <img src="assets/logo.png" alt="Logo R17" />
+</div>
+
+<!-- Sprites pixel flotando -->
+<div class="floating-sprite sprite-cheese"><img src="assets/queso.gif" alt=""></div>
+<div class="floating-sprite sprite-flask"><img src="assets/frasco.gif" alt=""></div>
+<div class="floating-sprite sprite-bio"><img src="assets/moneda.gif" alt=""></div>
+
+<!-- R17 corre por la pantalla y reacciona al mouse -->
+<img id="runningR17" src="assets/r17_walk.gif" alt="R17 corriendo" />
+
+<!-- ===== HERO ===== -->
+<section id="inicio" class="hero parallax">
+  <div class="layer layer-back"></div>
+  <div class="scanlines"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">R17 Escape</h1>
+    <p class="tagline">SOBREVIVE · ESCAPA · LIBÉRATE</p>
+    <p class="hero-sub">Antes de que sea demasiado tarde.</p>
+    <div class="hero-cta-row">
+      <a href="#gameplay" class="cta-btn">▶ JUGAR AHORA</a>
+      <a href="#personaje" class="cta-btn ghost">CONOCER A R17</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">▼ SCROLL ▼</div>
+</section>
+
+<!-- ===== ESTADÍSTICAS ===== -->
+<section class="stats-strip">
+  <div class="stat"><img src="assets/queso.gif" alt=""><b data-count="12">0</b><span>QUESOS</span></div>
+  <div class="stat"><img src="assets/keycard.png" alt=""><b data-count="5">0</b><span>NIVELES</span></div>
+  <div class="stat"><img src="assets/biohazard.png" alt=""><b data-count="30">0</b><span>TRAMPAS</span></div>
+  <div class="stat"><img src="assets/flask.png" alt=""><b class="static-q">?</b><span>JEFES</span></div>
+</section>
+
+<!-- ===== LORE ===== -->
+<section id="lore" class="section lore-section">
+  <div class="container">
+    <h2 class="section-title">EL LORE</h2>
+    <p class="section-sub">La historia detrás de la fuga.</p>
+    <div class="lore-grid">
+      <div class="lore-card">
+        <img src="assets/flask.png" class="lore-img" alt="">
+        <h3>EL LABORATORIO</h3>
+        <p>R17 ha visto cómo torturan a 16 ratones de diferentes especies hasta la muerte, ¡por eso necesitas ayudarlo a escapar urgentemente!</p>
+      </div>
+      <div class="lore-card">
+        <img src="assets/r17_jump1.png" class="lore-img r17-pic" alt="R17">
+        <h3>EL SUJETO R17</h3>
+        <p>R17 es el sujeto número diecisiete: un ratón modificado con inteligencia superior y un único objetivo... escapar.</p>
+      </div>
+      <div class="lore-card">
+        <img src="assets/keycard.png" class="lore-img" alt="">
+        <h3>LA HUIDA</h3>
+        <p>A través de alcantarillas y salas, deberá burlar al sistema con las tarjetas antes de que sea tarde.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PERSONAJE ===== -->
+<section id="personaje" class="section character-section">
+  <div class="container character-grid">
+    <div class="character-img-wrap">
+      <div class="char-glow"></div>
+      <img src="assets/r17_jump1.png" alt="R17" class="character-img" />
+      <img src="assets/queso.gif" alt="" class="orbit orbit-1">
+      <img src="assets/frasco.gif" alt="" class="orbit orbit-2">
+    </div>
+    <div class="character-info">
+      <span class="badge">SUJETO #017 · CLASIFICADO</span>
+      <h2 class="section-title left">R17</h2>
+      <p class="char-desc">Un pequeño ratón blanco con un corazón valiente. Rápido, ágil y curioso, R17 es la única esperanza de escapar del complejo de laboratorios subterráneos.</p>
+      <ul class="stats">
+        <li><span>VELOCIDAD</span><div class="bar"><i style="width:85%"></i></div></li>
+        <li><span>AGILIDAD</span><div class="bar"><i style="width:95%"></i></div></li>
+        <li><span>INTELIGENCIA</span><div class="bar"><i style="width:90%"></i></div></li>
+        <li><span>SIGILO</span><div class="bar"><i style="width:75%"></i></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GAMEPLAY ===== -->
+<section id="gameplay" class="section gameplay-section">
+  <div class="container">
+    <h2 class="section-title">GAMEPLAY</h2>
+    <p class="section-sub">Mira el teaser y entra al juego.</p>
+    <div class="gameplay-grid">
+      <div class="video-wrap">
+        <video src="assets/teaser.mp4" autoplay muted loop playsinline controls></video>
+      </div>
+      <div class="play-panel">
+        <h3>¿LISTO PARA ESCAPAR?</h3>
+        <p>Acompaña a R17 en su huida del laboratorio. Juega ya directamente en tu navegador.</p>
+        <a href="https://gd.games/instant-builds/8d07c4b1-b81a-450b-af12-209e48937ed0" target="_blank" rel="noopener" class="cta-btn big">▶ JUGAR R17 ESCAPE</a>
+        <p class="play-note">Sin descargas · Funciona en móvil y PC</p>
+      </div>
+    </div>
+
+    <h3 class="subsection-title">CONTROLES</h3>
+    <div class="controls-grid">
+      <div class="control-card">
+        <div class="key">← →</div>
+        <p>Moverse con las flechas izquierda y derecha</p>
+      </div>
+      <div class="control-card">
+        <div class="key">␣</div>
+        <p>Espacio para saltar obstáculos</p>
+      </div>
+      <div class="control-card">
+        <div class="key">↑</div>
+        <p>Con la tarjeta, pulsa ↑ para pasar de nivel</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NIVELES ===== -->
+<section id="niveles" class="section levels-section">
+  <div class="container">
+    <h2 class="section-title">NIVELES</h2>
+    <p class="section-sub">El camino de R17 hacia la libertad.</p>
+    <div class="levels-grid">
+      <div class="level-card">
+        <span class="level-num">01</span>
+        <h4>JAULA</h4>
+        <p>El despertar. R17 escapa de su jaula y descubre el laboratorio.</p>
+      </div>
+      <div class="level-card">
+        <span class="level-num">02</span>
+        <h4>HABITACIÓN DE SEGURIDAD Y LÁSER</h4>
+        <p>Cuidado con el abismo enorme y los rayos láser que vigilan cada paso.</p>
+      </div>
+      <div class="level-card">
+        <span class="level-num">03</span>
+        <h4>PASEO DE RIESGO</h4>
+        <p>¡Cuidado por dónde pisas! Encuentra la tarjeta de acceso y escala.</p>
+      </div>
+      <div class="level-card">
+        <span class="level-num">04</span>
+        <h4>NÚCLEO</h4>
+        <p>El reactor principal. Velocidad pura y láseres.</p>
+      </div>
+      <div class="level-card">
+        <span class="level-num">05</span>
+        <h4>EL GRAN NIVEL FINAL??</h4>
+        <p>¡Apresúrate! Todo se decide aquí. La libertad está al alcance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GAMEPLAY PARALLAX (reemplaza logros) ===== -->
+<section class="section gameplay-parallax">
+  <video class="bg-video" src="assets/teaser.mp4" autoplay muted loop playsinline></video>
+  <div class="parallax-overlay"></div>
+  <div class="container center" style="position:relative; z-index:3;">
+    <h2 class="section-title">EN ACCIÓN</h2>
+    <p class="section-sub">R17 corriendo, saltando y escapando.</p>
+    <div class="gif-strip">
+      <img src="assets/r17_walk.gif" alt="R17 caminando">
+      <img src="assets/queso.gif" alt="queso">
+      <img src="assets/moneda.gif" alt="moneda">
+      <img src="assets/frasco.gif" alt="frasco">
+      <img src="assets/r17_jump2.png" alt="R17 saltando">
+    </div>
+  </div>
+</section>
+
+<!-- ===== LÍNEA DE TIEMPO ===== -->
+<section id="timeline" class="section timeline-section">
+  <div class="container">
+    <h2 class="section-title">LÍNEA DE TIEMPO</h2>
+    <p class="section-sub">El viaje desde la idea hasta el juego.</p>
+    <ol class="timeline">
+      <li>
+        <span class="t-date">FEBRERO 2026</span>
+        <p>Nacen ideas y se crea a R17.</p>
+      </li>
+      <li>
+        <span class="t-date">MARZO 2026</span>
+        <p>Nivel demo y demo jugable del videojuego, llamado en un inicio "Ratones en Fuga".</p>
+      </li>
+      <li>
+        <span class="t-date">ABRIL – MAYO 2026</span>
+        <p>Revolución por niveles y desarrollo visual del videojuego a lo que es hoy en día.</p>
+      </li>
+      <li>
+        <span class="t-date">MAYO – JUNIO 2026</span>
+        <p>Compartido por el público.</p>
+      </li>
+    </ol>
+    <div class="center" style="text-align:center; margin-top:40px;">
+      <a class="cta-btn big" target="_blank" rel="noopener"
+         href="https://unadvirtualedu.sharepoint.com/sites/IngenieraMultimediaUNAD2/Documentos%20compartidos/Forms/AllItems.aspx?id=%2Fsites%2FIngenieraMultimediaUNAD2%2FDocumentos%20compartidos%2F%F0%9F%A4%A9Quinto%20Semestre%20%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%2F%F0%9F%92%A4Dise%C3%B1o%20Interactivo%E2%99%8C%2FGuia%20de%20Aprendizaje%202%20%2D%20Fase%202%20%2D%20Componente%20Practico%2FFASE%203&viewid=9daf6298%2D6830%2D48e8%2D94de%2D6bba02f83831">
+        📖 BITÁCORA DE DESARROLLO
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq-section">
+  <div class="container faq-container">
+    <h2 class="section-title">PREGUNTAS FRECUENTES</h2>
+    <details class="faq-item" open>
+      <summary>¿En qué dispositivos puedo jugar?</summary>
+      <p>R17 ESCAPE funciona directamente en el navegador, tanto en PC como en móvil. No necesitas descargar nada.</p>
+    </details>
+    <details class="faq-item">
+      <summary>¿El juego es gratuito?</summary>
+      <p>Sí, R17 ESCAPE es totalmente gratuito. Solo entra al enlace y juega.</p>
+    </details>
+    <details class="faq-item">
+      <summary>¿Cómo se controla en el celular?</summary>
+      <p>En móvil aparecen botones táctiles para mover, saltar y avanzar de nivel cuando tengas la tarjeta.</p>
+    </details>
+    <details class="faq-item">
+      <summary>¿Habrá más niveles?</summary>
+      <p>¡Sí! Estamos trabajando en nuevos mundos, jefes y un final secreto. Pronto más noticias.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ===== ACCIONES Y CONDICIONES · MOTOR GRÁFICO ===== -->
+<section class="section engine-section">
+  <div class="container center">
+    <h2 class="section-title">ACCIONES Y CONDICIONES</h2>
+    <p class="section-sub">Motor gráfico: GDevelop</p>
+    <div class="engine-grid">
+      <div class="engine-card">
+        <b>MOTOR</b>
+        <p>GDevelop · desarrollo sin código, exportable a web y móvil.</p>
+      </div>
+      <div class="engine-card">
+        <b>ACCIONES</b>
+        <p>Movimiento, salto, recolección de tarjetas, activación de puertas.</p>
+      </div>
+      <div class="engine-card">
+        <b>CONDICIONES</b>
+        <p>Colisión con trampas, recoger tarjeta antes de avanzar, llegar a la meta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CRÉDITOS / EQUIPO ===== -->
+<section id="creditos" class="section credits-section">
+  <div class="container center">
+    <h2 class="section-title">CRÉDITOS</h2>
+    <p class="credits-text">Un juego creado con pasión.</p>
+    <div class="credits-list">
+      <div><span>DISEÑO &amp; ARTE</span><p>Equipo R17</p></div>
+      <div><span>PROGRAMACIÓN</span><p>Equipo R17</p></div>
+      <div><span>MÚSICA</span><p>Equipo R17</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EQUIPO R17 ===== -->
+<section id="equipo" class="section team-section">
+  <div class="container center">
+    <h2 class="section-title">EQUIPO R17</h2>
+    <button id="teamToggle" class="cta-btn big">👥 INTEGRANTES DEL EQUIPO R17</button>
+    <ul id="teamList" class="team-list" hidden>
+      <li>Leonardo Valencia Espejo</li>
+      <li>Brayan Felipe Lemus</li>
+      <li>Aldair Jose Anaya Fabi</li>
+      <li>Tatiana David Flórez</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== FORMULARIO IDEAS ===== -->
+<section id="ideas" class="section ideas-section">
+  <div class="container">
+    <h2 class="section-title">ENVÍANOS TUS IDEAS</h2>
+    <p class="section-sub">Cuéntanos qué te gustaría ver en R17 ESCAPE.</p>
+    <form class="ideas-form" onsubmit="event.preventDefault(); this.querySelector('.form-msg').hidden=false; this.reset();">
+      <input type="text" name="nombre" placeholder="Tu nombre" required maxlength="80">
+      <input type="email" name="email" placeholder="Tu correo" required maxlength="120">
+      <textarea name="idea" placeholder="Tu idea para R17..." required maxlength="500" rows="5"></textarea>
+      <div class="form-cta">
+        <button type="submit" class="cta-btn big">✉ ENVIAR IDEA</button>
+      </div>
+      <p class="form-msg" hidden>¡Gracias! Tu idea fue enviada al equipo R17.</p>
+    </form>
+    <p class="copy" style="text-align:center; margin-top:40px;">© 2026 R17 ESCAPE · Todos los derechos reservados</p>
+  </div>
+</section>
+
+<button id="toTop" aria-label="Volver arriba">▲</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
